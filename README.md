@@ -1,4 +1,4 @@
-# Swiggy Sales & Restaurant Performance Dashboard
+# Swiggy Sales Performance Dashboard
 ## Project Overview
 
 Developed an interactive Excel dashboard to analyze Swiggy food delivery data and uncover sales trends, 
@@ -23,6 +23,7 @@ order trends, and regional revenue distribution for better business decision-mak
 - Top 5 Cities by Sales
 - Weekly Trend Analysis
 ## Dashboard
+![Swiggy Sales Performance Dashboard](https://github.com/ammu105/Swiggy-Sales-Performance-Dashboard/blob/main/Dashboard.png)
 
 ## Tools Used
 - Microsoft Excel
@@ -41,3 +42,11 @@ order trends, and regional revenue distribution for better business decision-mak
  - 📂 Dashboard Screenshots
  - 📄 Swiggy Dashboard.xlsx
  - 📄 README.md
+# 👩‍💻 Author
+
+### Amrutha Nagothi
+- 📧 amruthanagothi@gmail.com
+- 🌐 [Linkedin](www.linkedin.com/in/amrutha-nagothi-3s)           [GitHub](https://github.com/ammu105)
+
+
+
